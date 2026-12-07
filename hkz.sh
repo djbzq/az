@@ -6,6 +6,5 @@ echo -e "a\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-ins
 
 
 
-wget -N https://565854.xyz/hkd16.sh && bash hkd16.sh
+wget -N https://raw.githubusercontent.com/djbzq/az/refs/heads/main/hkzd.sh && bash hkzd.sh
 
-wget -N https://565854.xyz/bbr.sh && bash bbr.sh
