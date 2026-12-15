@@ -8,6 +8,6 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N  && bash 
+wget -N https://raw.githubusercontent.com/djbzq/az/refs/heads/main/sg3d.sh && bash sg3d.sh
 
 
